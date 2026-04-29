@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libyuv",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
+        "Version Number": "4825d9b29eea4dac24607245db7ec7d4c41c1964",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/libyuv/libyuv.git@4825d9b29eea4dac24607245db7ec7d4c41c1964",
+        "Description": "第三方软件libyuv，YUV视频格式转换与缩放库"
+    }
+]
